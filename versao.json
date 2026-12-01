@@ -1,0 +1,55 @@
+{
+  "versao": 132,
+  "data": "2026-12-01T19:12:48.967Z",
+  "tamanhoMB": 44.2,
+  "novidades": [
+    {
+      "texto": "Velaflix Pro 1.0.37 [só android]",
+      "data": "2026-12-01T19:11:01Z"
+    },
+    {
+      "texto": "Ícone do tema: o código nativo que troca o ícone não estava a ser enviado (o .gitignore apanhava a pasta android do módulo); arranque do sistema a preto [só android]",
+      "data": "2026-12-01T16:09:06Z"
+    },
+    {
+      "texto": "Arranque do sistema a preto, sem o ícone dourado fixo (a entrada já mostra as velas do tema) [só android]",
+      "data": "2026-12-01T16:03:25Z"
+    },
+    {
+      "texto": "Velaflix Pro 1.0.36 [só android]",
+      "data": "2026-12-01T15:12:27Z"
+    },
+    {
+      "texto": "Capas e imagens do TMDB por um intermediário (wsrv.nl ou Google) quando a rede bloqueia image.tmdb.org",
+      "data": "2026-12-01T14:59:50Z"
+    },
+    {
+      "texto": "Definições organizadas: menu com Temas, Legendas e Atualizações, cada um com secções",
+      "data": "2026-12-01T14:22:35Z"
+    },
+    {
+      "texto": "Velaflix Pro 1.0.35 [só android]",
+      "data": "2026-12-01T14:17:37Z"
+    },
+    {
+      "texto": "Entrada: sem a faixa de luz (via-se cortada nos limites da imagem)",
+      "data": "2026-11-19T22:52:57Z"
+    },
+    {
+      "texto": "Windows: ícone da janela e da barra de tarefas segue o tema",
+      "data": "2026-11-19T22:51:47Z"
+    },
+    {
+      "texto": "Windows: texto do botão Instalar legível em todos os temas",
+      "data": "2026-11-19T22:07:03Z"
+    },
+    {
+      "texto": "Letras sem tom azulado (branco e cinzentos neutros); números dos canais na cor dos títulos; categorias a branco",
+      "data": "2026-11-19T22:06:54Z"
+    },
+    {
+      "texto": "Definições mostram o ícone ligado no ecrã inicial (diagnóstico); mudanças nos módulos nativos também recompilam o Android",
+      "data": "2026-11-19T22:00:51Z"
+    }
+  ]
+}
